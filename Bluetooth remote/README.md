@@ -41,7 +41,7 @@ Here is the transition from the initial breadboard prototype to the final custom
 
 | Breadboard Prototype | Final Custom PCB |
 | :---: | :---: |
-| ![Breadboard Prototype](images/breadboard.jpeg) | ![Final Custom PCB](images/final-pcb.jpeg) |
+| ![Breadboard Prototype](images/breadbord_ver.jpeg) | ![Final Custom PCB](images/PCB_ver.jpeg) |
 
 ## 🚀 Usage
 1. Turn on the remote.
