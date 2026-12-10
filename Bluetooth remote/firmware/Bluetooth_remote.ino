@@ -5,7 +5,7 @@ const int BTN_BACK = 4;
 const int BTN_PLAY = 3;
 const int BTN_FWD  = 2;
 
-BleKeyboard bleKeyboard("VLC Remote 2", "Sadaham", 100);  // new name = Windows can't reuse the old bond
+BleKeyboard bleKeyboard("VLC Remote 2", "****", 100);  
 
 const int PINS[] = {BTN_MUTE, BTN_BACK, BTN_PLAY, BTN_FWD};
 bool lastState[4] = {HIGH, HIGH, HIGH, HIGH};
