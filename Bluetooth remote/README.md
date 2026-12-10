@@ -35,10 +35,13 @@ I built this remote to control my laptop's media playback from across the room w
 3. Install the `BleKeyboard` library via the Library Manager.
 4. Select "ESP32 Dev Module", connect via USB, and upload.
 
-## 🖼️ Build Journey
-*Replace these with your actual image paths*
-- [Breadboard Prototype](../images/breadboard_ver.jpg)
-- [Final Custom PCB](../images/PCB_ver.jpg)
+🖼️ Build Journey
+
+Here is the transition from the initial breadboard prototype to the final custom PCB design:
+
+| Breadboard Prototype | Final Custom PCB |
+| :---: | :---: |
+| ![Breadboard Prototype](images/breadboard.jpeg) | ![Final Custom PCB](images/final-pcb.jpeg) |
 
 ## 🚀 Usage
 1. Turn on the remote.
