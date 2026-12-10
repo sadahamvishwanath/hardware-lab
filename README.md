@@ -8,7 +8,7 @@ I use this space to document my journey from breadboard prototypes to custom PCB
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[01 - Bluetooth Media Remote](./01-bluetooth-media-remote)** | Custom ESP32 remote to control laptop media (VLC/YouTube) via Bluetooth HID. | ESP32, C++, Custom PCB, KiCad |
+| **[01 - Bluetooth Media Remote](./bluetooth-remote)** | Custom ESP32 remote to control laptop media (VLC/YouTube) via Bluetooth HID. | ESP32, C++, Custom PCB, |
 
 
 ---
